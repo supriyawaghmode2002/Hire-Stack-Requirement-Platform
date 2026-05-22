@@ -1,0 +1,55 @@
+﻿@model ERPEmployeeManagementMVC.Models.JobApplicationViewModel
+
+<h2>Job Application Details</h2>
+
+<table class="table table-bordered">
+    <tr><th>ID</th><td>@Model.JobApplicationId</td></tr>
+    <tr><th>User Name</th><td>@Model.UserFullName</td></tr>
+    <tr><th>Email</th><td>@Model.UserEmail</td></tr>
+    <tr><th>Technology</th><td>@Model.TechnologyName</td></tr>
+    <tr><th>Status</th><td>@Model.Status</td></tr>
+   @*  <tr><th>Exam Score</th><td>@Model.ExamScore</td></tr> *@
+    <tr><th>Applied On</th><td>@Model.AppliedOn?.ToString("dd-MM-yyyy")</td></tr>
+ @*    <tr><th>Exam Completed</th><td>@Model.ExamCompletedOn?.ToString("dd-MM-yyyy")</td></tr> *@
+</table>
+
+<a asp-action="Applications" class="btn btn-primary">Back to Applications</a>
+<form asp-action="UpdateStatus" method="post" class="mt-3">
+
+    <input type="hidden" name="id" value="@Model.JobApplicationId" />
+
+    <div class="mb-3">
+
+        @* ✅ Resume View Button *@
+        @if (!string.IsNullOrEmpty(Model.ResumePath))
+        {
+            <a href="@Model.ResumePath" target="_blank"
+               class="btn btn-info me-2">
+                📄 View Resume
+            </a>
+        }
+        else
+        {
+            <span class="text-danger me-2">
+                No Resume Uploaded
+            </span>
+        }
+
+      
+
+
+        @* ✅ Approve Button *@
+        <button type="submit" name="status" value="Approved"
+                class="btn btn-success me-2">
+            Approve
+        </button>
+
+        @* ❌ Reject Button *@
+        <button type="submit" name="status" value="Rejected"
+                class="btn btn-danger">
+            Reject
+        </button>
+
+    </div>
+
+</form>

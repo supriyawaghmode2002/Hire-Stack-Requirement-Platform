@@ -1,0 +1,41 @@
+﻿@model IEnumerable<ERPEmployeeManagementMVC.Models.JobApplicationViewModel>
+
+@{
+    ViewData["Title"] = "View Applications";
+}
+
+<h2>View Applications</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Applicant Name</th>
+            <th>Email</th>
+            <th>Technology</th>
+            <th>Score</th>
+            <th>Status</th>
+            <th>Applied Date</th>
+            <th>Action</th> <!-- Delete Button -->
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var app in Model)
+        {
+            <tr>
+                <td>@app.UserFullName</td>
+                <td>@app.UserEmail</td>
+                <td>@app.TechnologyName</td>
+                <td>@(app.ExamScore.HasValue? app.ExamScore.ToString() : "-")</td>
+                <td>@app.Status</td>
+                <td>@(app.AppliedOn.HasValue? app.AppliedOn.Value.ToString("dd-MM-yyyy") : "-")</td>
+                <td>
+                    <form asp-controller="Candidate" asp-action="Delete" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="id" value="@app.JobApplicationId" />
+                        <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this candidate?');">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

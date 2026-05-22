@@ -1,0 +1,60 @@
+﻿@model List<ERPEmployeeManagementMVC.Models.JobApplicationViewModel>
+
+@{
+    ViewData["Title"] = "Candidate Applications";
+}
+
+<!-- Link external CSS -->
+<link rel="stylesheet" href="~/css/candidate-applications.css" />
+
+<div class="dashboard-container">
+    <h2>📋 Candidate Applications</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Technology</th>
+                <th>Score</th>
+                <th>Status</th>
+                <th>Applied Date</th>
+                <th>Exam Completed</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var app in Model)
+            {
+                var statusClass = (app.Status ?? "Pending").ToLower() == "approved" ? "approved" :
+                (app.Status ?? "Pending").ToLower() == "rejected" ? "rejected" : "pending";
+
+                <tr>
+                    <td data-label="Name">@app.UserFullName ?? "Unknown"</td>
+                    <td data-label="Email">@app.UserEmail ?? "-"</td>
+                    <td data-label="Technology">@app.TechnologyName ?? "-"</td>
+                    <td data-label="Score">@((app.ExamScore ?? 0))</td>
+                    <td data-label="Status"><span class="badge @statusClass">@app.Status ?? "Pending"</span></td>
+                    <td data-label="Applied Date">@app.AppliedOn?.ToString("dd-MM-yyyy") ?? "-"</td>
+                    <td data-label="Exam Completed">@app.ExamCompletedOn?.ToString("dd-MM-yyyy") ?? "-"</td>
+                    <td data-label="Action">
+                        <a asp-action="Details" asp-route-id="@app.JobApplicationId" class="btn btn-sm btn-primary">View</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const rows = document.querySelectorAll("tbody tr");
+        rows.forEach((row, index) => {
+            row.style.opacity = 0;
+            setTimeout(() => {
+                row.style.transition = "0.5s";
+                row.style.opacity = 1;
+            }, index * 150);
+        });
+    });
+</script>

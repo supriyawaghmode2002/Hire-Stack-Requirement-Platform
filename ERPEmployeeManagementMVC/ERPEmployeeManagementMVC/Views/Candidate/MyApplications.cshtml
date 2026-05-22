@@ -1,0 +1,36 @@
+﻿@model IEnumerable<ERPEmployeeManagementMVC.Models.JobApplicationViewModel>
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+
+        <!-- Logout Button -->
+        <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+            @Html.AntiForgeryToken()
+            <button type="submit" class="btn btn-danger">Log Out</button>
+        </form>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Technology</th>
+       
+            <th>Status</th>
+            <th>Applied Date</th>
+       
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var app in Model)
+        {
+            var statusClass = (app.Status).ToLower() == "approved" ? "bg-success text-white" :
+            (app.Status).ToLower() == "rejected" ? "bg-danger text-white" : "bg-warning text-dark";
+            <tr>
+                <td>@app.UserFullName</td>
+                <td>@app.UserEmail</td>
+                <td>@app.TechnologyName</td>
+   
+                <td><span class="badge @statusClass">@app.Status ?? "Pending"</span></td>
+                <td>@app.AppliedOn?.ToString("dd-MM-yyyy")</td>
+            
+            </tr>
+        }
+    </tbody>
+</table>

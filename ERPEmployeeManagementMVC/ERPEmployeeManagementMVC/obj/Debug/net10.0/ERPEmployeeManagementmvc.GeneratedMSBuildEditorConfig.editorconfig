@@ -1,0 +1,167 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFramework = net10.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.RootNamespace = ERPEmployeeManagementmvc
+build_property.RootNamespace = ERPEmployeeManagementmvc
+build_property.ProjectDir = D:\ERPEmployeeManagement\ERPEmployeeManagementmvc\ERPEmployeeManagementmvc\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\ERPEmployeeManagement\ERPEmployeeManagementmvc\ERPEmployeeManagementmvc
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Candidate/ApplyJob.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FuZGlkYXRlXEFwcGx5Sm9iLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Candidate/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FuZGlkYXRlXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Candidate/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FuZGlkYXRlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Candidate/MyApplications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FuZGlkYXRlXE15QXBwbGljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Candidate/ViewApplication.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FuZGlkYXRlXFZpZXdBcHBsaWNhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Employee/ApplyLeave.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcQXBwbHlMZWF2ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Employee/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Employee/MyLeaves.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW1wbG95ZWVcTXlMZWF2ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Exam/Start.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhhbVxTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/Applications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcQXBwbGljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/CandidateApplications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcQ2FuZGlkYXRlQXBwbGljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/ConductExam.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcQ29uZHVjdEV4YW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/CreateTechnology.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcQ3JlYXRlVGVjaG5vbG9neS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/EditTechnology.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcRWRpdFRlY2hub2xvZ3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/Review.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcUmV2aWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Hr/Technologies.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSHJcVGVjaG5vbG9naWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Manager/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Shared/Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXExheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Technology/Apply.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaG5vbG9neVxBcHBseS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Technology/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaG5vbG9neVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Technology/index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaG5vbG9neVxpbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Technology/MyApplication.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVjaG5vbG9neVxNeUFwcGxpY2F0aW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/ERPEmployeeManagement/ERPEmployeeManagementmvc/ERPEmployeeManagementmvc/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-nf914rq9u3

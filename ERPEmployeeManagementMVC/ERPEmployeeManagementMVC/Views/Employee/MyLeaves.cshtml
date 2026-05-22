@@ -1,0 +1,60 @@
+﻿@using ERPEmployeeManagementMVC.Models
+@model List<LeaveRequest>
+
+@{
+    ViewData["Title"] = "My Leave";
+}
+
+<h2>My Leave Requests</h2>
+
+<a asp-controller="Employee" asp-action="CreateLeave" class="btn btn-primary mb-3">
+    Apply New Leave
+</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>From Date</th>
+            <th>To Date</th>
+            <th>Leave Type</th>
+            <th>Status</th>
+            <th>Reason</th>
+            <th>Applied On</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.FromDate.ToShortDateString()</td>
+                    <td>@item.ToDate.ToShortDateString()</td>
+                    <td>@item.LeaveType</td> <!-- old Leave -->
+                    <td>
+                        @if (item.Status == ERPEmployeeManagementMVC.Models.LeaveStatus.Approved)
+                        {
+                            <span class="badge bg-success">Approved</span>
+                        }
+                        else if (item.Status == ERPEmployeeManagementMVC.Models.LeaveStatus.Rejected)
+                        {
+                            <span class="badge bg-danger">Rejected</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-warning text-dark">Pending</span>
+                        }
+                    </td>
+                    <td>@item.Reason</td>
+                    <td>@item.CreatedDate.ToShortDateString()</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="6" class="text-center">No leave records found</td>
+            </tr>
+        }
+    </tbody>
+</table>

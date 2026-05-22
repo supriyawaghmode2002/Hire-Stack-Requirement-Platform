@@ -1,0 +1,16 @@
+﻿namespace ERPEmployeeManagementmvc.Views.Candidate
+{
+<h2>Job Details</h2>
+<p>Technology: @Model.JobApplication.Technology?.Name</p>
+<p>Status: @Model.JobApplication.Status</p>
+
+<h2>Application Info</h2>
+<p>User ID: @Model.Application.UserId</p>
+<p>Resume: <a href="@Model.Application.ResumePath">View Resume</a></p>
+<p>Applied On: @Model.Application.AppliedOn.ToString("dd-MM-yyyy")</p>
+}
+@if (!string.IsNullOrEmpty(Model.JobApplication.ResumePath))
+{
+    <p>Resume: <a href="@Url.Content(Model.JobApplication.ResumePath)" target="_blank">View Resume</a></p>
+}
+<p>Applied On: @Model.JobApplication.AppliedOn.ToString("dd-MM-yyyy")</p>

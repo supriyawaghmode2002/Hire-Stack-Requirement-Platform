@@ -1,0 +1,103 @@
+﻿@{
+    ViewData["Title"] = "HR Dashboard";
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .dashboard-container {
+        padding: 40px;
+        color: white;
+    }
+
+    .dashboard-title {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 32px;
+        font-weight: bold;
+    }
+
+    .card-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+
+    .dashboard-card {
+        background: white;
+        color: #333;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        transition: 0.3s;
+    }
+
+        .dashboard-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        .dashboard-card h4 {
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+    .dashboard-btn {
+        background: #2a5298;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        text-decoration: none;
+        display: inline-block;
+        transition: 0.3s;
+    }
+
+        .dashboard-btn:hover {
+            background: #1e3c72;
+            color: white;
+        }
+
+    @@media (max-width: 768px) {
+        .dashboard-container {
+            padding: 20px;
+        }
+    }
+</style>
+
+<div class="dashboard-container">
+    <div class="dashboard-title">
+        👨‍💼 HR Dashboard
+    </div>
+
+    <div class="card-container">
+
+        <!-- Applications Card -->
+        <div class="dashboard-card">
+            <h4>📋 View Applications</h4>
+            <p>Check candidate job applications and approve/reject them.</p>
+            <a asp-action="Applications" class="dashboard-btn">Open</a>
+        </div>
+
+        <!-- Technologies Card -->
+        <div class="dashboard-card">
+            <h4>💻 Manage Technologies</h4>
+            <p>Add or manage available technologies/jobs.</p>
+            <a asp-action="Technologies" class="dashboard-btn">Manage</a>
+        </div>
+       
+
+        <!-- Conduct Exam Card -->
+        <div class="dashboard-card">
+            <h4>📝 Conduct Exam</h4>
+            <p>Create and manage candidate exams.</p>
+            <a asp-action="ConductExam" class="dashboard-btn">Start</a>
+        </div>
+
+    </div>
+</div>

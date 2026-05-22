@@ -1,0 +1,62 @@
+﻿@model IEnumerable<ERPEmployeeManagementMVC.Models.JobApplication>
+
+
+@{
+    ViewData["Title"] = "Candidate Application";
+}
+
+<h2>Candidate Application</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Technology</th>
+            <th>Score</th>
+            <th>Status</th>
+            <th>Applied Date</th>
+            <th>Exam Completed</th>
+            <th>Action</th>
+
+        </tr>
+    </thead>
+
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.User?.FullName</td>
+                    <td>@item.User?.Email</td>
+                    <td>@item.Technology?.TechnologyName</td>
+                    <td>@(item.ExamScore ?? 0)</td>
+                    <td>@(item.Status ?? "Pending")</td>
+                    <td>@item.AppliedOn?.ToString("dd-MM-yyyy")</td>
+                    <td>@item.ExamCompletedOn?.ToString("dd-MM-yyyy")</td>
+                    <td>
+                        <a href="@Url.Action("Review", "Hr", new { id = item.JobApplicationId })" class="btn btn-info btn-sm">Review</a>
+                        <a asp-action="Approve" asp-route-id="@item.JobApplicationId" class="btn btn-success btn-sm">Select</a>
+                        <a asp-action="Reject" asp-route-id="@item.JobApplicationId" class="btn btn-danger btn-sm">Reject</a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="8" class="text-center">No Application Found</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+<div class="d-flex justify-content-center mb-3">
+    <a asp-controller="Hr"
+       asp-action="Dashboard"
+       class="btn btn-secondary">
+        ⬅ Back to Dashboard
+    </a>
+</div>

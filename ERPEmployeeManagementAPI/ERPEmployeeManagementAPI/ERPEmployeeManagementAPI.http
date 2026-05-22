@@ -1,0 +1,6 @@
+@ERPEmployeeManagementAPI_HostAddress = http://localhost:5078
+
+GET {{ERPEmployeeManagementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

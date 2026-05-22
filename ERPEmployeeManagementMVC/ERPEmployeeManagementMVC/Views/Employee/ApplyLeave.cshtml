@@ -1,0 +1,41 @@
+﻿@model ERPEmployeeManagementMVC.Models.LeaveRequest
+
+@{
+    ViewData["Title"] = "Apply Job";
+}
+
+<h2 class="mb-3">Apply Job</h2>
+
+<form method="post" asp-action="ApplyLeave">
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label>From Date</label>
+            <input asp-for="FromDate" type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>To Date</label>
+            <input asp-for="ToDate" type="date" class="form-control" />
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label>Leave Type</label>
+        <select asp-for="LeaveType" class="form-control">
+            <option value="">-- Select --</option>
+            <option>Casual</option>
+            <option>Sick</option>
+            <option>Paid</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label>Reason</label>
+        <textarea asp-for="Reason" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+    <a asp-action="Dashboard" class="btn btn-secondary">Cancel</a>
+
+</form>

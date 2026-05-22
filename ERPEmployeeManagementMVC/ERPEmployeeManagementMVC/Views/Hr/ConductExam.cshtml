@@ -1,0 +1,34 @@
+﻿@model List<Candidate>
+
+<h2>Conduct Exam</h2>
+<p>Exam Id : @ViewBag.ExamId</p>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info">No approved candidates found.</div>
+}
+else
+{
+    <form asp-action="SendExamLinks" method="post">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Approved</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model)
+                {
+                    <tr>
+                        <td>@c.Name</td>
+                        <td>@c.Email</td>
+                        <td>@(c.IsApproved ? "Yes" : "No")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        <button type="submit" class="btn btn-primary">Send Exam Links</button>
+    </form>
+}

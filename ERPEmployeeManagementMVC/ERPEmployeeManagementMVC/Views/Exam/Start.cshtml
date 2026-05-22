@@ -1,0 +1,116 @@
+﻿@{
+    ViewData["Title"] = "Online Exam";
+}
+
+<h2 class="mb-4">Online Technical Exam</h2>
+
+<div class="alert alert-info">
+    Time Remaining: <strong><span id="timer">05:00</span></strong>
+</div>
+
+<form id="examForm">
+
+    <!-- Question 1 -->
+    <div class="mb-3">
+        <p><strong>1. What is the extension of C# file?</strong></p>
+        <input type="radio" name="q1" value=".cs" /> .cs <br />
+        <input type="radio" name="q1" value=".java" /> .java <br />
+        <input type="radio" name="q1" value=".cpp" /> .cpp <br />
+        <input type="radio" name="q1" value=".py" /> .py
+    </div>
+
+    <!-- Question 2 -->
+    <div class="mb-3">
+        <p><strong>2. Which framework is used in ASP.NET Core?</strong></p>
+        <input type="radio" name="q2" value="MVC" /> MVC <br />
+        <input type="radio" name="q2" value="Django" /> Django <br />
+        <input type="radio" name="q2" value="Laravel" /> Laravel <br />
+        <input type="radio" name="q2" value="Flask" /> Flask
+    </div>
+
+    <!-- Question 3 -->
+    <div class="mb-3">
+        <p><strong>3. Which keyword is used to define a class in C#?</strong></p>
+        <input type="radio" name="q3" value="class" /> class <br />
+        <input type="radio" name="q3" value="define" /> define <br />
+        <input type="radio" name="q3" value="function" /> function <br />
+        <input type="radio" name="q3" value="model" /> model
+    </div>
+
+    <!-- Question 4 -->
+    <div class="mb-3">
+        <p><strong>4. Which database is commonly used with ASP.NET?</strong></p>
+        <input type="radio" name="q4" value="SQL Server" /> SQL Server <br />
+        <input type="radio" name="q4" value="MongoDB" /> MongoDB <br />
+        <input type="radio" name="q4" value="MySQL" /> MySQL <br />
+        <input type="radio" name="q4" value="All" /> All
+    </div>
+
+    <!-- Question 5 -->
+    <div class="mb-3">
+        <p><strong>5. Which method handles HTTP POST in MVC?</strong></p>
+        <input type="radio" name="q5" value="HttpPost" /> HttpPost <br />
+        <input type="radio" name="q5" value="HttpGet" /> HttpGet <br />
+        <input type="radio" name="q5" value="HttpDelete" /> HttpDelete <br />
+        <input type="radio" name="q5" value="HttpPut" /> HttpPut
+    </div>
+
+    <button type="button" class="btn btn-success" onclick="submitExam()">
+        Submit Exam
+    </button>
+</form>
+
+<hr />
+
+<div id="result" class="mt-4"></div>
+
+<script>
+    // Timer (5 minutes)
+    var timeLeft = 300;
+    var timerDisplay = document.getElementById("timer");
+
+    var countdown = setInterval(function () {
+        var minutes = Math.floor(timeLeft / 60);
+        var seconds = timeLeft % 60;
+
+        timerDisplay.textContent =
+            (minutes < 10 ? "0" : "") + minutes + ":" +
+            (seconds < 10 ? "0" : "") + seconds;
+
+        if (timeLeft <= 0) {
+            clearInterval(countdown);
+            submitExam();
+        }
+
+        timeLeft--;
+    }, 1000);
+
+    function submitExam() {
+
+        clearInterval(countdown);
+
+        var score = 0;
+
+        var answers = {
+            q1: ".cs",
+            q2: "MVC",
+            q3: "class",
+            q4: "All",
+            q5: "HttpPost"
+        };
+
+        for (var key in answers) {
+            var selected = document.querySelector('input[name="' + key + '"]:checked');
+            if (selected && selected.value === answers[key]) {
+                score++;
+            }
+        }
+
+        document.getElementById("result").innerHTML =
+            "<div class='alert alert-success'>" +
+            "<h4>Your Score: " + score + " / 5</h4>" +
+            "</div>";
+
+        document.getElementById("examForm").style.display = "none";
+    }
+</script>

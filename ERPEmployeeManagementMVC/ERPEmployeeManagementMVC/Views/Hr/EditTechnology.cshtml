@@ -1,0 +1,24 @@
+﻿@model ERPEmployeeManagementMVC.Models.Technology
+
+@{
+    ViewData["Title"] = "Edit Technology";
+}
+
+<h2>Edit Technology</h2>
+
+<form asp-action="EditTechnology" method="post">
+    <input type="hidden" asp-for="TechnologyId" />
+    <div class="form-group mb-2">
+        <label asp-for="TechnologyName" class="form-label"></label>
+        <input asp-for="TechnologyName" class="form-control" />
+        <span asp-validation-for="TechnologyName" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Technologies" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

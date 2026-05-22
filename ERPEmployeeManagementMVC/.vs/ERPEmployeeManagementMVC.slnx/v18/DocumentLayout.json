@@ -1,0 +1,1109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\jobapplicationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\jobapplicationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\candidate\\myapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\candidate\\myapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\candidate\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\candidate\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\candidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\candidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\candidate\\applyjob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\candidate\\applyjob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\technology\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\technology\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\applications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\applications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\conductexam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\conductexam.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\exam\\start.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\exam\\start.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\data\\erpemployeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\data\\erpemployeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\erpemployeemanagementmvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\erpemployeemanagementmvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\examcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\2c21b7585c3ae13b213b2b10d4415b55827785b2\\Views_Hr_Details_cshtml.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\shared\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\shared\\layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\candidate\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\candidate\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\candidateapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\candidateapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\candidateapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\candidateapplications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\candidate\\viewapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\candidate\\viewapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\technologies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\technologies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\technology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\technology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\technologycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\technologycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\technology\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\technology\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\technology\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\technology\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\leavestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\leavestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\helper\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\helper\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\createtechnology.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\createtechnology.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\review.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\review.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\hr\\edittechnology.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\hr\\edittechnology.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\technology\\myapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\technology\\myapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\employee\\myleaves.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\employee\\myleaves.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\enum\\leavestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\enum\\leavestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\dtos\\applicationsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\dtos\\applicationsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\dtos\\technologydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\dtos\\technologydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\helper\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\helper\\jwttokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\emailsetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\emaillog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\emaillog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\views\\employee\\applyleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\views\\employee\\applyleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|d:\\erpemployeemanagement\\erpemployeemanagementmvc\\erpemployeemanagementmvc\\erpemployeemanagementmvc.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6DB3D10D-FED2-FAF6-5C48-88611D71C7C8}|ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj|solutionrelative:erpemployeemanagementmvc\\erpemployeemanagementmvc.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CandidateController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\CandidateController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\CandidateController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\CandidateController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\CandidateController.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAA3wKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T05:47:18.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyApplications.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\MyApplications.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Candidate\\MyApplications.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\MyApplications.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Candidate\\MyApplications.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T06:35:49.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JobApplication.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\JobApplication.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\JobApplication.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\JobApplication.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\JobApplication.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA0wB4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:25:34.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JobApplicationViewModel.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\JobApplicationViewModel.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\JobApplicationViewModel.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\JobApplicationViewModel.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\JobApplicationViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T10:40:14.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T10:57:15.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\Index.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Candidate\\Index.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\Index.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Candidate\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T11:00:53.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:18:06.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplyJob.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\ApplyJob.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Candidate\\ApplyJob.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\ApplyJob.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Candidate\\ApplyJob.cshtml",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAAJYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T05:04:40.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HrController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\HrController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\HrController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\HrController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\HrController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:25:41.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Apply.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\Apply.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Technology\\Apply.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\Apply.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Technology\\Apply.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T05:25:23.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:08:13.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Start.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Exam\\Start.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Exam\\Start.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Exam\\Start.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Exam\\Start.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T06:28:39.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConductExam.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\ConductExam.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\ConductExam.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\ConductExam.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\ConductExam.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T06:27:09.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErpEmployeeDbContext.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Data\\ErpEmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Data\\ErpEmployeeDbContext.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Data\\ErpEmployeeDbContext.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Data\\ErpEmployeeDbContext.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAIwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T07:13:34.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Applications.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Applications.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\Applications.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Applications.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\Applications.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T07:40:38.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T08:08:07.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ERPEmployeeManagementmvc.csproj",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "RelativeToolTip": "ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-20T12:56:54.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ExamController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\ExamController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\ExamController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\ExamController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\ExamController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:19:45.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Program.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Program.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Program.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:27:17.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Details.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\Details.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Details.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T15:31:05.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Views_Hr_Details_cshtml.g.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\2c21b7585c3ae13b213b2b10d4415b55827785b2\\Views_Hr_Details_cshtml.g.cs",
+              "ToolTip": "C:\\Users\\admin\\AppData\\Local\\Temp\\.vsdbgsrc\\2c21b7585c3ae13b213b2b10d4415b55827785b2\\Views_Hr_Details_cshtml.g.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:30:25.442Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:18:16.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Layout.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Shared\\Layout.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Shared\\Layout.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Shared\\Layout.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Shared\\Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:01:58.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\Details.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Candidate\\Details.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\Details.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Candidate\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T11:06:06.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CandidateApplication.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\CandidateApplication.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\CandidateApplication.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\CandidateApplication.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\CandidateApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T09:20:15.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Candidate.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Candidate.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\Candidate.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Candidate.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\Candidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:18:41.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ViewApplication.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\ViewApplication.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Candidate\\ViewApplication.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Candidate\\ViewApplication.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Candidate\\ViewApplication.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T10:20:50.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CandidateApplications.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\CandidateApplications.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\CandidateApplications.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\CandidateApplications.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\CandidateApplications.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T12:25:50.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T09:52:23.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\Dashboard.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Dashboard.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\Dashboard.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T08:14:29.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Technologies.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Technologies.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\Technologies.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Technologies.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\Technologies.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T05:51:00.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\appsettings.json",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\appsettings.json",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T11:13:39.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\User.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\User.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wB8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:49:21.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\LeaveRequest.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\LeaveRequest.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\LeaveRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:30:29.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Technology.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Technology.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\Technology.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Technology.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\Technology.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:26:19.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TechnologyController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\TechnologyController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\TechnologyController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\TechnologyController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\TechnologyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:05:21.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\index.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Technology\\index.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\index.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Technology\\index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T13:20:37.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\Create.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Technology\\Create.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\Create.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Technology\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T06:42:53.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LeaveStatus.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\LeaveStatus.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\LeaveStatus.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\LeaveStatus.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\LeaveStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:45:55.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Application.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\Application.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Application.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\Application.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T11:40:10.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "JWTHelper.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Helper\\JWTHelper.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Helper\\JWTHelper.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Helper\\JWTHelper.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Helper\\JWTHelper.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:57:58.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Exam.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\Exam.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\Exam.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T15:05:28.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateTechnology.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\CreateTechnology.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\CreateTechnology.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\CreateTechnology.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\CreateTechnology.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T10:05:04.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EditTechnology.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\EditTechnology.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\EditTechnology.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\EditTechnology.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\EditTechnology.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T10:05:46.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Review.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Review.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\Review.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Review.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\Review.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T09:29:27.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Index.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Hr\\Index.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Hr\\Index.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Hr\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:30:05.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MyApplication.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\MyApplication.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Technology\\MyApplication.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Technology\\MyApplication.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Technology\\MyApplication.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T11:09:45.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Manager\\Index.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Manager\\Index.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Manager\\Index.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Manager\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:31:08.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T06:05:56.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T06:05:58.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MyLeaves.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Employee\\MyLeaves.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Employee\\MyLeaves.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Employee\\MyLeaves.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Employee\\MyLeaves.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwDEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T10:23:25.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RegisterVm.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\RegisterVm.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\RegisterVm.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\RegisterVm.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\RegisterVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:57:27.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LeaveStatus.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Enum\\LeaveStatus.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Enum\\LeaveStatus.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Enum\\LeaveStatus.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Enum\\LeaveStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T10:37:09.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T10:06:38.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LoginVm.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\LoginVm.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\LoginVm.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\LoginVm.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\LoginVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:51:01.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "TechnologyDTO.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\DTOs\\TechnologyDTO.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\DTOs\\TechnologyDTO.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\DTOs\\TechnologyDTO.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\DTOs\\TechnologyDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:33:35.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ApplicationsDTO.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\DTOs\\ApplicationsDTO.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\DTOs\\ApplicationsDTO.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\DTOs\\ApplicationsDTO.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\DTOs\\ApplicationsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:31:31.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Employee\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Employee\\Dashboard.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Employee\\Dashboard.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Employee\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:08:12.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "JwtTokenHelper.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Helper\\JwtTokenHelper.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Helper\\JwtTokenHelper.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Helper\\JwtTokenHelper.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Helper\\JwtTokenHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T06:05:58.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:50:51.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "EmailSetting.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\EmailSetting.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\EmailSetting.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\EmailSetting.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\EmailSetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T12:24:50.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "EmailLog.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\EmailLog.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\EmailLog.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\EmailLog.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\EmailLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:50:49.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Models\\RegisterViewModel.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T06:08:05.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Controllers\\ManagerController.cs",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T09:26:40.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ApplyLeave.cshtml",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T11:08:33.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementMVC\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementMVC\\ERPEmployeeManagementMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ERPEmployeeManagementMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-20T10:54:30.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ERPEmployeeManagementmvc",
+              "DocumentMoniker": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "RelativeDocumentMoniker": "ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "ToolTip": "D:\\ERPEmployeeManagement\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "RelativeToolTip": "ERPEmployeeManagementmvc\\ERPEmployeeManagementmvc.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-23T09:53:41.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAOYUAAAAAAAAAAAQwBIVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-20T09:39:59.281Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
